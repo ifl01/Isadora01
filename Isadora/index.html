@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-conter">
+        <img src="imagem\nami.png" alt="avatar do Isadora01" class="rounded-circle" width="150" height="150" srcset="">
+        <p class="lead">Eu sou Isadora01</p>
+        <h1>Eu ajudo na tecnologia</h1>
+        <p>Sou aluna, e ajudo aqueles que tem inteesse em tecnologia!</p>
+        <p>Minhas habilidades</p>
+        <div>
+            <p class="badge bg-secondary">HTML</p>
+            <p class="badge bg-secondary">CSS</p>
+            <p class="badge bg-secondary">JavaScript</p>
+            <p class="badge bg-secondary">Scratch</p>
+        </div>
+    </header>
+    <main class="container">
+        <h2>Meus projetos</h2>
+        <div class="row">
+
+            <!--Projeto 1-->
+            <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="imagem\minecraft.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Minha Biblioteca: Uma Webpage Criativa</h5>
+                        <p class="card-text">
+                            Este projeto é uma página web que apresenta um dos meus jogos favoritos, incluindo
+                            informações sobre os criadores, datas de lançamento e links para
+                            abaixar ou comprar na Play Store. A página foi criada com CSS para uma visão agradável e uso
+                            de
+                            fontes externas do Google Fonts.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal"
+                            data-bs-target="#modal1">Confira essa experiência</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Projeto 2-->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="imagem\ainda.estou.aqui.png" class="card-img-top"
+                    alt="imagem do projeto de biblioteca virtual">
+                <div class="card-body">
+                    <h5 class="card-title">Filme interessante!</h5>
+                    <p class="card-text">
+                        O filme "Ainda Estou Aqui" é um drama biográfico que narra a história real do desaparecimento do
+                        deputado federal Rubens Paiva durante a ditadura militar no Brasil, focando na resistência e na
+                        luta da sua família, especialmente da sua esposa Eunice Paiva, para encontrar a verdade. A obra
+                        é baseada no livro homônimo de Marcelo Rubens Paiva, filho do casal, e mostra a força de Eunice
+                        em se reinventar e proteger os cinco filhos após a violência do Estado.
+                    </p>
+                    <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Confira
+                        essa experiência</button>
+                </div>
+            </div>
+        </div>
+
+        <!--Projeto 3-->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="imagem\ainda.estou.aqui.png" class="card-img-top"
+                    alt="imagem do projeto de biblioteca virtual">
+                <div class="card-body">
+                    <h5 class="card-title">Meu livro favorito!</h5>
+                    <p class="card-text">
+                        "Verity", de Colleen Hoover, narra a história de Lowen, uma escritora em dificuldades
+                        financeiras que aceita um trabalho como ghostwriter para a famosa Verity Crawford, que sofreu um
+                        acidente e está incapaz de escrever. Ao ir até a mansão de Verity, Lowen encontra um manuscrito
+                        inacabado que revela segredos perturbadores sobre a vida e a mente da autora, levantando
+                        questões sobre o que é verdade e o que é mentira.
+                    </p>
+                    <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Confira
+                        essa experiência</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!--Modal 1-->
+    <div class="modal" id="#modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Minha Biblioteca: Uma Webpage Criativa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Este projeto é uma página web que apresenta um dos meus jogos favoritos desde pequeno,
+                        incluindo informações sobre os criadores, datas de lançamento e links para abaixar ou comprar
+                        Play Store.
+                        A página foi criada com CSS para uma visão agradável e uso de fontes externas do Google Fonts.
+                    </p>
+                    <img src="imagem\minecraft.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                </div>
+                <div class="modal-footer">
+                    <a href="">Ver projeto ao vivo</a>
+                    <a href="">Ver código do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Modal 2-->
+    <div class="modal" id="#modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Filme interessante!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> O filme "Ainda Estou Aqui" é um drama biográfico que narra a história real do desaparecimento do
+                        deputado federal Rubens Paiva durante a ditadura militar no Brasil, focando na resistência e na
+                        luta da sua família, especialmente da sua esposa Eunice Paiva, para encontrar a verdade. A obra
+                        é baseada no livro homônimo de Marcelo Rubens Paiva, filho do casal, e mostra a força de Eunice
+                        em se reinventar e proteger os cinco filhos após a violência do Estado. </p>
+                    <img src="imagem\ainda.estou.aqui.png" class="card-img-top"
+                        alt="Imagem do projeto de biblioteca virtual">
+                </div>
+                <div class="modal-footer">
+                    <a href="">Ver projeto ao vivo</a>
+                    <a href="">Ver código do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Modal 3-->
+    <div class="modal" id="#modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Meu livro favorito!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> "Verity", de Colleen Hoover, narra a história de Lowen, uma escritora em dificuldades
+                        financeiras que aceita um trabalho como ghostwriter para a famosa Verity Crawford, que sofreu um
+                        acidente e está incapaz de escrever. Ao ir até a mansão de Verity, Lowen encontra um manuscrito
+                        inacabado que revela segredos perturbadores sobre a vida e a mente da autora, levantando
+                        questões sobre o que é verdade e o que é mentira. </p>
+                    <img src="imagem\verity.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                </div>
+                <div class="modal-footer">
+                    <a href="">Ver projeto ao vivo</a>
+                    <a href="">Ver código do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container py-5">
+        <h2>Entre em contato</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="">GitHub</a>
+        </div>
+        <p class="my-5 text-center">© Copyright 2024. Produzido por Isadora01</p>
+    </footer>
+</body>
+
+</html>
